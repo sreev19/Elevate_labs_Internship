@@ -1,0 +1,406 @@
+Order ID,Product Name,Brand,Category,Price,Quantity Sold,Order Date
+394a108e-3237-407c-a361-77fb216068cc,Gamepad,Logitech,Smart Home,346.96,20,19-06-2025
+d1aac887-5bea-4d7e-9c69-13367bfcebd2,Smart Plug,Sony,Accessories,116.66,7,25-08-2024
+7389de9d-a9b1-46c3-9677-8f8c5bbb82ed,Smartwatch,Logitech,Electronics,487.23,13,28-06-2025
+86ab724c-7d37-4e34-b1c2-deb16584a27d,Bluetooth Speaker,Samsung,Electronics,334.36,7,16-10-2024
+74c17266-a0ab-40a2-8ee7-1d4aa7afce04,Keyboard,Apple,Electronics,409.43,8,05-12-2023
+ecab71b4-fbb6-402d-8b28-f1674ac59d87,Keyboard,Apple,Smart Home,183.5,19,21-08-2023
+62b8e1f0-d3e5-47f3-a8ae-51ce08fcdb60,Headphones,Samsung,Smart Home,161.96,6,25-07-2024
+845bb84a-25d6-420a-a22a-af33df971092,Smartwatch,Logitech,Wearables,271.17,10,03-05-2025
+f93b78d7-ac6b-4b32-80a5-547964ea03c8,Headphones,Sony,Gaming,89.59,18,18-11-2024
+79c35893-4238-4d00-adee-2ca0b8b05d89,Smartphone,OnePlus,Gaming,499.05,7,26-01-2024
+0eb237e9-d0eb-4945-9a84-46a953486c04,Mouse,Apple,Wearables,84.1,14,17-12-2023
+a5bec731-84e4-4ca7-98e0-d679fd16eca3,Smartphone,AmazonBasics,Wearables,81.67,19,23-03-2025
+06aa7c92-26a5-401f-929d-768c93d978d0,Smartwatch,Apple,Smart Home,381.2,9,29-02-2024
+539e2ab9-cf7a-4b08-9210-acc283775376,Mouse,Sony,Accessories,143.82,16,21-05-2025
+cf325f0a-c9c0-46b5-8ac1-ab95df538f3b,Smart Plug,OnePlus,Accessories,339.02,3,10-09-2023
+16b72429-7b48-4e7a-a218-81a59cbcaeb2,Smart Plug,Logitech,Wearables,298.1,12,17-08-2024
+b55a17cd-3729-4719-9e3c-8db84b83792c,Smartwatch,OnePlus,Accessories,143.09,16,31-10-2023
+009b8c9e-1e73-4a7a-aebc-962dc99e4c43,Bluetooth Speaker,Logitech,Gaming,419.8,1,24-10-2023
+58d24222-e79b-45bc-86cf-77f4b1ca2c77,Keyboard,Logitech,Smart Home,486.16,1,15-04-2025
+392a8299-86ff-416a-a619-ec03048a0422,Bluetooth Speaker,Samsung,Accessories,260.03,7,28-01-2024
+b9be1af8-ee3e-4eae-aa76-8384891d6df5,Headphones,OnePlus,Gaming,359.75,18,21-09-2024
+aea359af-a99d-4005-ad4a-e65f11b140ce,Smartphone,Boat,Smart Home,382.94,14,16-05-2025
+94671e9e-482a-45ec-b714-a4e6efc05367,Mouse,AmazonBasics,Gaming,192.09,8,13-04-2024
+7830f8b7-699c-4410-b502-9a00b69bb095,Keyboard,AmazonBasics,Smart Home,344.23,11,08-04-2025
+808caa37-f94b-4991-aaee-9439a27f7dea,Gamepad,Logitech,Accessories,97.72,16,06-09-2023
+744e5636-e6b8-4de2-bf6a-549668384e17,Headphones,TP-Link,Electronics,91.6,14,06-03-2024
+4b609fef-b9dc-490c-9e53-23c86050d471,Smartwatch,OnePlus,Gaming,470.53,19,29-01-2025
+2ba0c768-5297-4c7d-aac6-a76962c636fa,Smartwatch,OnePlus,Accessories,345.89,12,24-08-2024
+8834a02c-73fb-4bb1-9710-7aece51994ee,Bluetooth Speaker,Logitech,Wearables,308.78,2,16-06-2024
+1dcb9751-33e7-433e-a50f-fd666e72be69,Smart Plug,OnePlus,Smart Home,477.81,1,15-09-2023
+e5bc182d-8337-4ee7-a5fe-b594cfac02a2,Headphones,Sony,Electronics,406.28,2,17-01-2024
+7a6c6c59-cb2a-408d-9773-5d608c8c9945,Bluetooth Speaker,Samsung,Wearables,393.48,11,01-08-2024
+807934d5-8178-46c4-8ff1-02355a714bde,Smartwatch,Samsung,Smart Home,309.91,17,06-03-2025
+6746b067-a4fb-456b-bc07-fe20eb66d0fe,Gamepad,TP-Link,Accessories,338.69,18,01-03-2025
+86c3b4c5-7b90-4b57-9dff-8fb191cafd51,Bluetooth Speaker,Apple,Accessories,408.04,16,05-12-2024
+68c10693-860e-45e4-90b7-9d10ec04404d,Keyboard,OnePlus,Accessories,209.59,2,18-06-2025
+66e14378-1ac3-4dd0-b1d7-7b3f4049c7e1,Smartphone,Boat,Gaming,106.69,8,28-01-2024
+d80b855c-6219-4334-98ae-5ff00191c368,Gamepad,Sony,Smart Home,279.55,11,27-06-2024
+3709539c-52ce-426d-944f-d9715db100f6,Mouse,TP-Link,Electronics,286.56,3,22-09-2024
+8f6bdb1d-3ccd-4492-aaa9-e9d68f26ef0c,Mouse,Boat,Wearables,425.37,9,18-11-2023
+57a5eafd-85a0-404d-a60e-8c8d1f82b660,,Boat,Electronics,87.21,11,22-11-2023
+9137c7e3-38d4-41f6-8ad6-588d784cb76a,Bluetooth Speaker,,Wearables,322.1,6,08-10-2023
+e5259aa7-bc14-4840-9e63-225f98cf5c83,Gamepad,Apple,Gaming,63.57,15,26-01-2024
+6a86ad80-24f6-4b52-88b7-316a46f1b390,Headphones,Samsung,Wearables,450.61,13,03-08-2025
+e634fa5d-fb82-4e6c-a26d-815ac125bd70,Bluetooth Speaker,TP-Link,Accessories,157.77,18,13-09-2024
+06723587-a33a-4e77-9bfe-0b132246f89e,Keyboard,Logitech,Smart Home,76.27,3,24-09-2023
+bd0918ac-f390-493b-a1ad-5a788934d478,Bluetooth Speaker,Sony,Gaming,489.52,7,07-06-2025
+a5e59b2e-d694-498c-8157-52438766c81c,Headphones,TP-Link,Wearables,262.8,12,24-10-2024
+7c76011a-dc3a-4b0b-a4b7-3eeea815f8d0,Smartphone,AmazonBasics,Electronics,281.35,11,14-04-2025
+fbc31211-6030-4a83-a2b2-ab602b18896e,Smartphone,TP-Link,Smart Home,487.49,6,28-07-2025
+55783c41-7a86-4e96-a2b6-2fa676cfe88b,Gamepad,OnePlus,Electronics,91.19,9,15-01-2025
+ccb42936-3837-4081-a24b-47802b5e76de,Bluetooth Speaker,TP-Link,Wearables,362.3,8,05-10-2024
+39833f91-fa79-413f-8639-e536b52eb556,Keyboard,Apple,Wearables,97.94,6,09-08-2024
+38b6662b-1ecf-4ad8-a007-5148d47812c0,Smartphone,AmazonBasics,Gaming,181.44,20,07-04-2025
+a9dd7613-9555-4aeb-90d6-137a5e529f84,Smart Plug,Apple,Electronics,388.02,6,03-03-2025
+2bf101e1-9443-4bcd-9d59-ca70f17a7cf8,Headphones,AmazonBasics,Gaming,483.67,4,17-12-2024
+81aee273-cdb9-4b01-9098-97eb5dd44e58,Smartphone,Apple,Smart Home,448.84,11,21-03-2025
+b19bea85-d0b1-4bd7-8451-a3230d6acab2,Smartphone,Logitech,Wearables,377.68,17,27-12-2023
+93224c3f-cc4b-4d26-a5db-a9f1acaae882,Mouse,,Smart Home,105.16,18,24-02-2025
+2612892e-1f95-4f5c-a148-efb5f151062a,Headphones,Samsung,Electronics,22.42,12,31-12-2024
+3262d6ae-1920-46b4-822b-25e71424f047,Smart Plug,Boat,Accessories,120.57,16,04-09-2024
+48a8f956-f5bd-4265-be16-88390ae33633,Keyboard,Samsung,Gaming,293,19,27-12-2024
+1e632290-a289-4147-9b5a-2ae891f55157,Gamepad,Sony,Smart Home,402.17,17,17-08-2024
+26cf3b05-f281-4754-9160-28a7a301a7ae,Bluetooth Speaker,Sony,Gaming,19.41,9,26-06-2024
+a80eba2b-a8b5-472b-b93c-26318c8e765f,Gamepad,Sony,Gaming,438.68,11,25-01-2024
+f04bf5be-f76f-46c5-9762-c9c868fa9094,Smart Plug,Logitech,Gaming,87.34,16,06-11-2023
+675ec19b-0c25-4a5d-9831-f9b89387b649,Bluetooth Speaker,Sony,Accessories,14.22,12,20-05-2024
+9427eb87-0904-4948-ae29-a7f286423d36,Smartwatch,Samsung,Electronics,319.06,20,21-02-2025
+9ca9c329-4d7c-4aee-91d0-7f1854f85200,Smart Plug,Boat,Accessories,221.43,12,07-07-2024
+9445eb0d-4d77-4562-9c20-99641f2a2444,Smartphone,OnePlus,Smart Home,154.86,17,30-03-2025
+39ff1284-26e3-428f-9db6-298268e13e35,Smart Plug,TP-Link,Gaming,84.8,17,26-05-2024
+8a443743-0aca-42f1-831d-04d2b4fa3bf9,Gamepad,Apple,Electronics,18.87,14,30-06-2024
+7a397865-249b-4164-a351-ff5fe5e97207,Mouse,Samsung,Accessories,243.92,14,17-11-2023
+ce6b8f2b-4375-4f4f-bab0-6145d6b438d3,Smartwatch,Samsung,Accessories,414.39,9,20-12-2023
+2bbb8e57-7be1-4a90-ab3b-e67caacb2981,Gamepad,TP-Link,Smart Home,378.15,12,03-08-2025
+33283e9c-f1d5-4040-b582-bb06258b8b68,Keyboard,Logitech,Smart Home,37.09,11,13-07-2024
+6a2a0419-5b4e-4c1e-83ce-c3b9a4b15b7a,Smartwatch,Samsung,Wearables,357.99,17,07-08-2023
+ae565a69-6d68-4b1c-b82c-c66b3bb701ce,Mouse,,Wearables,85.82,7,05-08-2023
+5bfdc1c4-0674-4e75-9b59-cb1f88c9e182,Bluetooth Speaker,,Electronics,180.05,16,25-05-2025
+8564b797-b2ac-4724-879e-f94d154f3c37,Gamepad,TP-Link,Smart Home,408.25,19,06-08-2023
+82e6d16e-501a-463a-b217-9f1bdba25641,Keyboard,Samsung,Electronics,494.29,11,18-06-2025
+cb50a85f-0a82-453e-b093-e596a73e47f9,Smart Plug,Boat,Gaming,36.94,14,18-07-2025
+5f65a5c8-daa1-4965-a12f-fac9a003e17c,Bluetooth Speaker,Boat,Electronics,410.49,18,27-11-2024
+5d68a8c1-af82-45fb-9842-67dfc37838ec,Smartwatch,Logitech,Smart Home,472.31,19,20-02-2025
+143e7269-9b39-477b-91d8-07a96994528d,Headphones,Sony,Smart Home,267.75,18,23-07-2024
+60f88b1a-600b-4676-94a9-ce8b2b3f4d96,Smart Plug,OnePlus,Gaming,421.27,14,07-06-2024
+4e66fbbb-c397-4245-82a5-a4411a6ed2c9,Mouse,TP-Link,Smart Home,136.4,12,28-12-2024
+2b28aa46-bc57-4032-a6c9-b8da52f43a58,Smartwatch,OnePlus,Smart Home,163.66,7,29-01-2025
+3232af9e-a62d-48b1-b24e-fdabbf9eacd8,Mouse,Logitech,Accessories,147.3,19,06-02-2025
+b5a9a721-c515-4a7c-97b1-50dfe6ed71ad,Mouse,Boat,Electronics,441.57,12,27-02-2024
+0e818aab-b7bc-4c90-a963-7804099114c7,Smartphone,Boat,Electronics,220.55,12,04-06-2024
+d4aa8907-7973-40ce-8fff-dc156875e17f,Mouse,Samsung,Gaming,152.75,9,23-03-2025
+25a37841-52fc-4a1b-9f3b-21f2e69156fb,Smartphone,Logitech,Smart Home,47.13,6,07-01-2025
+72c2d541-00b9-4c96-9e09-413f81bc7309,Smart Plug,Apple,Gaming,179.99,8,05-08-2023
+b797a95d-a6af-4c9b-a4ea-52dc20204213,Keyboard,Apple,Smart Home,32.64,11,04-02-2025
+7fc0b5e5-628d-4365-a754-31a2eea04beb,Smartphone,Apple,Smart Home,144.51,15,10-09-2023
+9bac6558-961a-43cc-9ed4-59f83afdf1a3,Bluetooth Speaker,TP-Link,Accessories,73.92,11,14-06-2024
+045f027a-4988-4b15-9bbe-522961b53baf,Smartwatch,OnePlus,Gaming,430.41,3,16-10-2023
+d6d096b0-433d-4c56-b48b-e4dc9a41f2be,Bluetooth Speaker,Apple,Gaming,203.78,19,31-12-2024
+ed3be334-cceb-4680-9736-fcc25c81b689,Keyboard,Sony,Smart Home,255.86,20,13-10-2024
+b9f4e9c3-7bf8-436f-b400-59c871de3682,Keyboard,AmazonBasics,Electronics,368.48,17,15-05-2025
+e4d0a7f9-f5d8-461f-80d0-83cfbb9f285c,Bluetooth Speaker,OnePlus,Electronics,333.83,20,09-03-2024
+2057523c-c5ae-40a3-a0e3-1f3ea0de2f1e,Bluetooth Speaker,OnePlus,Gaming,329.72,16,22-01-2024
+8d17da8a-4916-4d4d-b34b-73afc018e1f2,Smartphone,TP-Link,Wearables,412.6,8,19-03-2025
+75d269be-c6db-4b2c-82a8-63199cfda7b4,Smartphone,OnePlus,Wearables,169.85,17,13-02-2024
+30beba6d-2cee-497f-91cd-e87d271da8ff,Bluetooth Speaker,Sony,Wearables,396.92,17,27-10-2024
+2b929b42-5ab4-4caf-a5a6-e1e043b9c4c5,Headphones,Sony,Gaming,293.17,3,23-12-2023
+328a0d7e-a5fa-4b88-9174-14485d065110,Smartwatch,AmazonBasics,Smart Home,46.66,8,18-03-2024
+1950dec4-b47a-4fd8-b5b2-b0c991db964d,Smartphone,Logitech,Gaming,78.46,8,08-09-2023
+a761969d-c0fd-42ee-9cee-fe84b1aaa652,Smartphone,OnePlus,Electronics,202.71,5,30-07-2025
+19288052-be92-486b-bb72-f26e915b206b,,Samsung,Gaming,294.77,2,06-05-2024
+5ff7fdbc-1476-48dd-89f4-7ee33763e6a1,Headphones,Sony,Smart Home,389.82,5,20-02-2025
+b18b605c-a049-4592-8a8b-aaf558146141,Keyboard,TP-Link,Wearables,293.79,1,30-06-2024
+91cc081c-55d4-4f68-95b1-6ac359e19a49,Bluetooth Speaker,Samsung,Accessories,357.66,9,07-11-2024
+8d53f506-5589-446c-948f-6dbe64f69483,Smartphone,TP-Link,Smart Home,185.29,14,29-11-2024
+cdfa910f-bd92-452d-9ae4-9881a9e7f3ea,Mouse,Boat,Accessories,248.49,7,03-06-2024
+dcb3a241-b25b-4b87-a0d3-ec46b594477d,Bluetooth Speaker,AmazonBasics,Accessories,450.22,7,30-09-2023
+398372f0-9bba-4985-a607-bfe420a7be2f,Mouse,OnePlus,Gaming,225.42,18,29-08-2024
+93cd50ce-2dc3-4923-abc9-4088df05c87e,Smartwatch,Sony,Smart Home,479.19,18,09-06-2024
+5f75696d-541b-40f4-b1ae-af0a101a3a6e,,Boat,Electronics,74.05,7,11-06-2024
+fd29ad63-c6f7-445d-8544-ff00a275da84,Headphones,AmazonBasics,Smart Home,164.41,16,13-08-2023
+50cb06d2-88f2-4ee4-a8d0-bba38300d98d,Mouse,OnePlus,Accessories,224.27,11,25-11-2023
+a16d223b-3985-46b1-9cf4-73085ef15011,Mouse,Logitech,Wearables,295.63,18,12-11-2023
+22652a49-54c6-41b4-a9d4-5e664a8fb6ee,Smartwatch,TP-Link,Gaming,74.79,17,29-10-2023
+6d0eb1c7-4f88-44f1-874e-13090347f98e,Smart Plug,Boat,Electronics,235.23,18,08-06-2024
+2198d218-27c3-4cd6-a35d-161c418a0c0a,Bluetooth Speaker,Apple,Gaming,492.51,20,30-09-2024
+74fc9e3f-76fc-434a-a049-f94d7bdf3eb4,Bluetooth Speaker,Boat,Accessories,495.57,17,02-06-2025
+f62243e9-4b30-4d25-9b27-2b2b1ea4c924,Smartphone,Boat,Accessories,59.49,7,26-03-2025
+96901a54-83ac-46dc-9c00-882127fff85f,Smartphone,TP-Link,Accessories,485.93,11,08-04-2025
+dea000cc-27e5-40db-b93e-01df2ebe5ed5,Smartphone,AmazonBasics,Wearables,407.13,5,10-03-2025
+4968fe35-2de3-4bb1-a452-b3f21439c48e,Bluetooth Speaker,Samsung,Wearables,359.35,13,04-07-2025
+037fc1d0-3f33-4f11-84fe-641e85958d4a,Bluetooth Speaker,Sony,Electronics,201.33,5,29-05-2024
+5d42c44c-a106-4880-bbaa-ab797d4243c5,Bluetooth Speaker,Apple,Smart Home,96.21,10,11-04-2025
+7d154db8-0ec1-49cb-a3e3-c4c320761719,Bluetooth Speaker,OnePlus,Smart Home,142.94,19,26-09-2023
+f9b793b7-856b-470b-9b24-6871c5aaf4f3,Headphones,AmazonBasics,Gaming,75.43,13,31-03-2024
+b77a504a-b5ea-4704-9a57-b75a92e5ac1f,Gamepad,Boat,Gaming,108.08,13,29-04-2024
+cdebcf81-ad1c-4799-b91c-513d1ff75392,Smartwatch,Samsung,Gaming,333.63,18,28-10-2023
+9e40f2b0-f066-4341-8a61-2a8ff8d806e8,Keyboard,Sony,Wearables,431.94,19,03-08-2025
+5f579f50-c6f6-4faf-9046-c6f74e180d7d,Smartphone,TP-Link,Gaming,262.77,13,11-11-2024
+15f04ce6-5861-434c-9619-3f14b23fcae2,Smartwatch,Samsung,Gaming,97.29,9,04-01-2025
+5980403b-c15e-40a7-b688-03a54a8a9c8b,Smartwatch,Samsung,Wearables,267.78,8,25-06-2025
+84767903-6344-43fa-9d71-f2c8552ee5d0,Bluetooth Speaker,Logitech,Accessories,23.72,13,27-04-2025
+f2df2b35-59f8-4143-a0f9-154cd15c8d9e,Smartwatch,Sony,Gaming,187.69,1,02-01-2024
+620f28c7-acdc-40be-b0f3-48583cb254bb,Keyboard,Apple,Smart Home,300.55,16,11-12-2023
+682e5409-3a1c-4f58-bba4-21c31a74f484,Mouse,Samsung,Gaming,225.49,6,07-07-2025
+363a1012-67f9-4b48-9d8b-138c080b23a0,Keyboard,Samsung,Electronics,401.37,17,07-08-2024
+9a064af9-eb26-40eb-9241-755750f20f82,Mouse,AmazonBasics,Wearables,57.56,3,19-03-2025
+723c0b60-62dd-41f2-aaa9-f899ff565ad7,Gamepad,TP-Link,Gaming,11.98,3,19-04-2025
+66227a34-41e5-465f-8b80-faf17931ff38,Keyboard,Samsung,Accessories,215.45,3,15-08-2023
+c12eeeb5-30b7-4151-a41d-bde6476e5084,Smartwatch,Logitech,Smart Home,451.13,9,05-03-2024
+f4b55cb9-55c3-463d-a3dd-ac257a64d73e,Mouse,TP-Link,Smart Home,60.88,10,30-03-2024
+0ef3bcfb-0498-4bcc-9f62-064758851174,Bluetooth Speaker,Apple,Smart Home,48.82,7,28-03-2025
+221888e3-1afb-424f-afe9-04f9a185f007,Smart Plug,Boat,Electronics,451.07,10,26-05-2025
+f6ffc8c8-cb9e-4859-a2c5-40e20c4c6817,Keyboard,TP-Link,Wearables,95.17,18,21-05-2024
+0ff7a53b-c8b7-443f-b4bb-196dee5ef1fa,Smart Plug,Boat,Electronics,291.94,13,23-12-2024
+b4ee4263-0384-4069-9947-4b06f6fd0836,Smartphone,AmazonBasics,Gaming,404.25,20,08-01-2024
+6454a9ab-c521-40d0-9d39-624e89949503,Smart Plug,TP-Link,Accessories,438.54,8,03-12-2023
+f4bd3ec9-0cd7-49e8-a6a5-4896744a19cb,Mouse,Samsung,Electronics,471.13,8,30-05-2024
+eb7e64a7-136b-4337-920b-cb732915d8f6,Smartwatch,Samsung,Smart Home,489.02,14,04-06-2024
+3c416f91-0c88-41a0-a312-5a0586d01d66,Gamepad,Samsung,Electronics,499.42,3,30-05-2025
+272d9c83-9f3c-4aed-bafb-eba90f350d46,Mouse,AmazonBasics,Wearables,53.87,9,11-11-2023
+7df4050b-6cb5-4e58-8d29-5f95d3627b5e,Headphones,AmazonBasics,Smart Home,206.69,18,16-10-2024
+e07f9d6e-7e78-46c7-9104-a13c0361f169,Bluetooth Speaker,Logitech,Wearables,11.13,12,07-03-2025
+ed71f593-b716-4495-98f7-f82d9c44d891,Bluetooth Speaker,TP-Link,Wearables,197.05,7,06-12-2023
+5a8060f2-b4e6-46cc-9a48-36d3749e5ae1,Smartphone,TP-Link,Electronics,354.44,15,24-12-2024
+9c405dee-77c7-4cce-ab33-6bb1de2573b1,Smartphone,Samsung,Wearables,248.77,15,27-09-2024
+41158e38-affa-469a-9fc5-e0443804c178,Smartwatch,Boat,Electronics,463.54,6,18-01-2024
+c266b958-b867-4be2-9380-10a2cfc52507,Smartwatch,OnePlus,Accessories,264.54,12,20-01-2024
+dc4f2f62-7172-4a40-90b7-00aabe6ca6aa,Headphones,TP-Link,Accessories,424.69,6,14-05-2024
+08b850d5-415a-45b5-85b7-bb4bf95c187f,Keyboard,Sony,Accessories,164.53,8,05-11-2023
+31718188-8bf5-4b3c-9601-b800aff4386d,Smart Plug,Samsung,Wearables,87.06,12,20-11-2023
+aae89938-f0af-4d04-895c-7f462188c1fd,Smartphone,Sony,Electronics,441.72,13,31-07-2025
+8f812331-db0c-4650-8352-bbe7c952475d,Gamepad,OnePlus,Gaming,316.33,9,21-12-2024
+eda4a683-5411-4480-99ca-19a3ab31583a,Mouse,Boat,Wearables,141.33,3,06-08-2024
+df2f1146-e09c-4e13-9c5c-1b4050d3c731,Bluetooth Speaker,Boat,Electronics,241.69,14,14-06-2024
+7b2693ce-cc1e-4f38-8789-f0c044fa88e8,Mouse,Boat,Accessories,482.52,11,15-11-2023
+89a0e4b8-646e-4d3a-8e20-0c4a4d1fa3cf,,AmazonBasics,Smart Home,68.56,10,28-02-2024
+4b776140-5c9d-4ea0-84c7-8c604c2b4db6,Smartphone,AmazonBasics,Accessories,126.48,5,12-06-2024
+0e24b6fc-61d4-487f-b34a-8a7965294fad,Headphones,Apple,Gaming,115.22,1,28-05-2024
+a9dd7613-9555-4aeb-90d6-137a5e529f84,Smart Plug,Apple,Electronics,388.02,6,03-03-2025
+3956d2ac-6af8-40d8-8076-c04b0de00f22,Headphones,Boat,Accessories,449.59,18,07-12-2023
+fce67618-7865-4e53-80aa-c596c3927223,Smartphone,,Smart Home,139.34,18,24-03-2024
+41db7812-e0ff-42be-8085-7c1204ff1a69,Gamepad,OnePlus,Gaming,331.82,9,10-10-2023
+1922c6c7-648a-448e-9373-182ebc48075b,Mouse,Logitech,Wearables,425.87,18,19-12-2023
+4037236a-fa21-484e-ab79-649dffe1008a,Mouse,OnePlus,Accessories,419.53,19,05-05-2024
+18fc7189-1329-4dac-9353-dbe4d7982bd2,Mouse,Boat,Wearables,222.65,14,28-10-2024
+4557c09f-b4e6-472f-8943-4db1d78af004,Keyboard,TP-Link,Accessories,436.55,7,19-07-2025
+433bce3a-3135-4aa5-8f9e-355087d90430,Keyboard,AmazonBasics,Gaming,170.56,17,20-06-2024
+4e6f24d0-1d43-4470-8a9a-1138033098ad,Smartphone,Boat,Gaming,495.92,19,12-10-2024
+464a7bd3-a9b6-4b56-a387-d6b05d8fcf08,Gamepad,TP-Link,Gaming,256.88,11,31-01-2024
+08629dbc-0f28-4f30-83ce-dd76d6141d54,Keyboard,Logitech,Accessories,374.15,5,16-04-2025
+3e7e3156-3a0a-423c-8a70-5413059461de,Bluetooth Speaker,Boat,Electronics,462.98,15,08-02-2024
+0c2ea7bc-d295-4909-a878-b8eec8ec2f6b,Smartphone,Samsung,Electronics,56.94,19,05-04-2024
+8a6daf2e-c3f7-4201-9c98-3191db29553d,Gamepad,AmazonBasics,Gaming,193.42,6,25-03-2025
+dd3159d4-9ad3-47a6-9921-d0f15eb5f823,Keyboard,Boat,Electronics,447.51,19,10-01-2025
+d6bcfe99-3a00-4c04-bab8-8c7634b6d75c,Smartphone,Boat,Smart Home,217.43,11,17-02-2024
+78db2f72-f24d-43ed-ba59-a7df4ec12d86,Bluetooth Speaker,Apple,Smart Home,355.6,20,21-05-2024
+59805301-6480-4003-a814-ec08744a10ac,Smart Plug,OnePlus,Electronics,347.05,7,25-09-2023
+93248570-f0d4-461b-9662-47790e88f496,Keyboard,Logitech,Gaming,484.34,12,12-04-2025
+0cb57ea6-7ee6-4c1f-864b-fbe68b5e5914,Headphones,OnePlus,Gaming,388.13,18,24-11-2024
+1b5000e0-11ec-4ca6-8415-0eb4659b1cec,Keyboard,Samsung,Gaming,59.68,11,21-02-2025
+9add76c7-6c56-4dd9-9a3d-65d3a9a4ad28,Smartwatch,Sony,Smart Home,231.81,4,06-04-2024
+1be2bdd3-d736-4035-8c9e-e7adaf61ae81,Smartphone,Boat,Smart Home,218.43,5,14-10-2024
+55d0bb9d-4ddd-4682-99ca-1766fb624f27,Gamepad,TP-Link,Electronics,450.55,17,19-06-2025
+d477e27c-6c13-489d-9ff4-f15196bce274,Headphones,Sony,Wearables,168.92,19,07-08-2024
+ab828125-ce39-4ce5-ad65-8dcb3226d8f8,Keyboard,Boat,Wearables,126.09,20,27-12-2024
+15019754-e09b-40c1-8616-7a9240208468,Smart Plug,Samsung,Wearables,460.55,6,11-08-2023
+60bf62bc-13fb-4581-a742-428a9db0fac8,Headphones,AmazonBasics,Gaming,205.76,10,23-06-2025
+0b8ae33f-24c2-4571-8f8d-4751a6da84e5,Gamepad,OnePlus,Wearables,78.61,16,11-12-2024
+3399e493-067a-45bb-b9d8-961b94446cf9,Mouse,AmazonBasics,Electronics,339.95,12,01-07-2024
+35aa6fd4-82f1-449a-8b9b-f2bbbe23143d,Smart Plug,Sony,Accessories,181.75,4,05-09-2023
+28844ec7-c4cd-4e63-8ef5-8515214cfb58,Mouse,Boat,Accessories,60.23,19,25-04-2025
+2f487597-32d7-4d7e-bf42-e561e463c433,Smartwatch,Logitech,Wearables,166.62,9,06-07-2024
+4cef157b-283d-43ae-a2e3-497aad2f1d62,Keyboard,TP-Link,Accessories,154.89,12,02-05-2024
+d39090a2-f449-4ef3-b931-03b55a0f7362,Gamepad,Logitech,Electronics,471.13,20,20-02-2025
+af1751c7-ddf8-4f06-8c1b-4cc9a2c21420,Keyboard,Apple,Accessories,321.66,19,27-02-2024
+48def724-29bd-4efa-ad32-c83473e151ee,,AmazonBasics,Smart Home,105.05,9,27-09-2024
+2305d38d-3a58-42f6-991b-468342f9d13b,Bluetooth Speaker,TP-Link,Accessories,87.32,19,08-08-2024
+5c70ab5f-1f6f-4363-a493-b87a039e917d,Bluetooth Speaker,AmazonBasics,Gaming,289.54,3,08-11-2024
+48def724-29bd-4efa-ad32-c83473e151ee,,AmazonBasics,Smart Home,105.05,9,27-09-2024
+d2281b65-7107-4c9d-9b58-d25832bc2aec,Keyboard,Sony,Accessories,481.47,5,09-11-2023
+f069dbba-1ed5-4c6c-a703-848ba8fbef5b,Headphones,TP-Link,Accessories,342.17,4,21-08-2024
+44624772-f783-4f6b-8268-918a874877fe,Gamepad,AmazonBasics,Accessories,318.47,8,06-11-2024
+3e0f33c9-faf4-473c-99ec-f5c7fee87cc4,Smart Plug,Logitech,Gaming,45.68,2,09-03-2024
+a302b5c7-e08a-45f3-9618-cac617b95707,Bluetooth Speaker,AmazonBasics,Gaming,281.49,7,01-12-2023
+60f88b1a-600b-4676-94a9-ce8b2b3f4d96,Smart Plug,OnePlus,Gaming,421.27,14,07-06-2024
+a358bd44-12eb-41e7-9ed2-94eb5e5030f7,Smartwatch,AmazonBasics,Gaming,357.84,2,07-12-2023
+1fca588a-a4e1-4cd1-bbc9-336c436e6b51,Gamepad,Logitech,Electronics,338.45,19,20-10-2023
+297b1449-ca77-4662-801a-b4a995dde14d,Smartwatch,Apple,Wearables,142.06,8,31-10-2024
+5bfd794d-5a5a-4b32-bd01-5ce2cb32fb53,Mouse,TP-Link,Electronics,189.02,20,14-11-2024
+1d9b51d8-fc52-4f14-8952-d09ffee1bda7,Smartwatch,Boat,Accessories,172.49,10,16-07-2024
+47805a3f-0a9d-44d7-a54f-64a983e309b2,Smartphone,Boat,Smart Home,179.41,8,28-01-2025
+02690a46-d562-40cb-8916-b919b8529ffa,Bluetooth Speaker,Logitech,Wearables,74.22,17,27-01-2025
+b03bcc87-cb47-47a6-9265-138c218e3be5,Headphones,Boat,Wearables,267.55,16,29-07-2025
+516e2a93-c331-4201-9b70-64326af7978a,Gamepad,AmazonBasics,Electronics,265.02,1,07-03-2025
+c8be546c-a201-4358-a8fb-b60b51ead1a6,Bluetooth Speaker,TP-Link,Gaming,413.09,7,18-05-2024
+1825b9ad-1bfb-41ce-a5f1-aed9d4cfbaba,Smartphone,Samsung,Accessories,316.9,12,06-01-2024
+a21ac7de-f5d4-4f7a-8c57-acd3ff16109b,Gamepad,AmazonBasics,Accessories,159.72,1,25-08-2024
+e3226de4-4891-4042-9e9b-8d9b40ef74a5,Keyboard,Apple,Wearables,207.97,12,28-02-2025
+836a747c-2e37-4686-85c5-a496b4172410,Keyboard,OnePlus,Accessories,364.34,7,07-06-2024
+4de750b8-6e6d-449c-a71c-d3b89cab368d,Keyboard,OnePlus,Electronics,162.35,17,05-09-2024
+63ae730c-2697-43c8-9b4b-fa50e529cd84,Smart Plug,TP-Link,Electronics,59.96,8,31-10-2024
+c4839510-e3e9-48cf-a006-fc99179122a1,Smartwatch,Samsung,Smart Home,307.39,14,13-11-2023
+6a196503-d0ae-45d9-9750-932ad1b7face,Bluetooth Speaker,AmazonBasics,Smart Home,334.52,8,07-02-2025
+8c9c5ba6-2841-415e-8d41-a2be68499c19,Keyboard,Samsung,Gaming,384.37,4,28-02-2025
+7c62537d-e6df-498e-a8ca-4e6996a801fe,Gamepad,Logitech,Accessories,20.85,8,29-08-2023
+db35b73e-4fa4-4085-856c-34a638b66933,Bluetooth Speaker,TP-Link,Accessories,266.02,20,23-11-2024
+92a820ae-4992-4163-976e-7b93f323ad6b,Keyboard,TP-Link,Wearables,175.92,15,08-10-2024
+74f13960-a917-481c-9c24-b4a6d241c238,Bluetooth Speaker,Sony,Gaming,12.94,14,07-06-2025
+ba6f3559-6654-4748-bc6e-73160c635508,Smartwatch,AmazonBasics,Gaming,359.37,1,31-05-2024
+dbe75197-f165-4c45-a772-3882e7f8968f,Gamepad,,Electronics,113.76,15,13-01-2025
+462a91ec-ca22-4316-a22d-4fad83fc0a4f,Smart Plug,Logitech,Wearables,346.83,2,23-12-2024
+4d2c4bd2-25df-4a93-847e-6e1b4bce820f,Smartwatch,Boat,Wearables,316.74,15,01-12-2023
+def32557-5743-4827-893a-93bc1e441600,Smartwatch,OnePlus,Accessories,243.99,13,03-03-2024
+4f5ed3dc-5411-4524-8646-3cfb14a25004,Keyboard,Boat,Wearables,242.6,6,18-12-2023
+d78cc503-9a76-4b30-8866-3ab25793a25f,Smartwatch,AmazonBasics,Gaming,152.63,7,08-07-2025
+ab223f44-ba15-4be8-99de-4fd822ddd6b7,Smartphone,TP-Link,Wearables,195.84,7,05-04-2025
+895be195-66c2-4448-b54b-1278b0516aee,Smartphone,Boat,Smart Home,462.59,10,28-10-2023
+caaa1270-aa8e-42c4-be71-a80fd24268e6,Smart Plug,TP-Link,Smart Home,385.71,4,05-06-2024
+5360eb24-da65-4694-bd0b-fe97a17f72b6,Mouse,AmazonBasics,Wearables,387.99,3,13-03-2024
+e03b2bdc-02a1-47cd-8bb3-7eb081e6f0b8,Smartphone,TP-Link,Accessories,383.38,1,22-12-2024
+3fe3bf45-aab9-44ad-8b9b-1a8a58d5e265,Smartwatch,Apple,Wearables,300.29,7,14-11-2023
+1ac4b57e-d073-42f0-ba65-8196ebda8fbe,Bluetooth Speaker,Apple,Wearables,146.55,4,27-11-2024
+a52c9882-44a4-4cbc-91ac-62be3ae5e370,Smartwatch,Logitech,Wearables,285.55,19,06-05-2025
+6f9e005b-1e95-4fbc-a601-2c7fe6153c4a,Smartwatch,Sony,Electronics,321.12,14,21-04-2024
+3af1a247-12fd-4241-bcf0-e71f79c136e1,Keyboard,Sony,Wearables,20.65,1,10-08-2024
+a4bb8db5-16a6-4715-972d-e7edec33e401,Smartwatch,Apple,Smart Home,99.18,14,29-04-2025
+04858f9c-6599-4ba3-ae24-03d040dcae74,Smartphone,Samsung,Electronics,80.86,15,15-11-2024
+2be1318e-fe41-43de-a9e6-76ca59ec98e0,Smartphone,Boat,Accessories,308.94,8,06-04-2025
+4433ef27-0526-490a-96a4-c9c3edde2ac3,Smart Plug,Apple,Electronics,299.21,4,09-07-2025
+1c0e626e-2762-4d13-8ac5-877c78d0cc82,Headphones,Logitech,Wearables,328.98,5,04-04-2025
+5919d3fc-abef-4042-a59c-57ab531427cb,Bluetooth Speaker,Boat,Electronics,213.46,17,27-10-2023
+5689835e-7a40-420f-a385-dedee9b4561b,Smartphone,Samsung,Smart Home,218.26,15,01-02-2025
+a0669893-edcb-4854-a189-08a9c1b58507,Keyboard,Samsung,Smart Home,181.42,19,04-04-2024
+e685f812-3311-4a69-a89e-5e4e14790182,Mouse,Boat,Gaming,104.29,18,07-01-2024
+bae898dd-3910-4a68-a49c-e0b93b288c1b,Smartwatch,AmazonBasics,Wearables,336.72,2,21-03-2024
+ef470def-362f-43d9-ad67-612c3806708e,Smartphone,Apple,Smart Home,30.73,19,27-09-2024
+77ac25ad-e72b-4f57-8d5f-2612895dce05,Bluetooth Speaker,Apple,Wearables,238.1,5,11-06-2024
+9445eb0d-4d77-4562-9c20-99641f2a2444,Smartphone,OnePlus,Smart Home,154.86,17,30-03-2025
+70c0b92e-ffd6-4234-b175-2e4c1118766d,Headphones,Logitech,Gaming,58.62,6,03-03-2025
+42eb0f80-677c-41c9-932d-e2ad9b9eb4ca,Keyboard,AmazonBasics,Gaming,222.15,7,27-06-2025
+f53390c3-ae04-41e3-8a73-5c0f1d4dae14,Bluetooth Speaker,Samsung,Wearables,473.44,1,23-05-2025
+fa33d91e-1f64-4e33-a9a2-ee5715b1d6b4,Smart Plug,Logitech,Wearables,139.44,16,20-07-2025
+cdf31666-471c-4bb0-b530-b38c6e78de9b,Bluetooth Speaker,Samsung,Wearables,41.36,5,18-09-2023
+2008f918-ed31-44ed-ab4b-a016517a68ac,Smartwatch,Boat,Gaming,137.49,9,01-04-2024
+569e8a5a-947b-47c2-a96f-b91b0b57e594,Bluetooth Speaker,TP-Link,Accessories,41.56,14,30-05-2024
+d51e0628-bcae-474d-a27f-401b9b184da2,Smartphone,Samsung,Electronics,56.34,15,16-05-2024
+01842a94-46cc-4dab-960b-3b0723ff42b2,Gamepad,Boat,Smart Home,138.96,16,08-01-2025
+9f60d007-b150-4609-baf0-5a885968b2f4,Bluetooth Speaker,Sony,Gaming,402.24,11,12-04-2025
+07c0e737-4cbf-4fd3-826b-602b1246c560,Smart Plug,Sony,Wearables,343.77,9,05-04-2025
+e1dc5bc5-f2a6-4371-b98d-5e824d64fe10,Bluetooth Speaker,Boat,Gaming,481.5,20,18-02-2024
+a957c973-2788-46f6-990b-3138b9e2c536,Smart Plug,Boat,Gaming,497.58,2,24-09-2024
+61ea0d5d-d906-445f-85f5-acea9a9e5385,Smart Plug,Sony,Smart Home,280.94,15,20-09-2023
+581841df-2e0c-4fd3-a82d-a5535a1d5c61,Headphones,Logitech,Smart Home,490.21,8,08-02-2025
+d78849ee-006f-44b2-b662-376a10c66cb1,,OnePlus,Electronics,158.37,9,12-12-2023
+dd6b1479-9668-44f1-bf9c-11f901d4196e,Smartphone,AmazonBasics,Wearables,487.53,7,17-03-2025
+d577b7a5-8175-479a-8c4c-bf085363e1bb,Smartphone,Samsung,Accessories,84.86,13,06-03-2025
+984d733c-c752-46ba-9fe6-3900ae6c42a6,Headphones,Logitech,Wearables,166.24,9,01-10-2023
+8b2efad7-58bd-490e-9204-b65627471c34,Mouse,OnePlus,Accessories,490.92,15,30-11-2023
+77b17c8f-57b8-42f7-b5c0-f4f7add382a1,Headphones,TP-Link,Smart Home,342.98,5,29-03-2024
+1ccbb2b5-a4c1-4655-8d07-7c0425a5230b,Keyboard,Sony,Gaming,92.15,16,09-01-2025
+216646e8-fd0c-403e-b295-e94417db6df5,Bluetooth Speaker,Boat,Gaming,376.91,11,15-06-2025
+b0b996c9-01e0-43fd-90e4-eaf3089a71d6,Bluetooth Speaker,Logitech,Gaming,116.78,8,04-02-2024
+cb275f0e-868b-45ab-ab70-f7bb383fc16a,Smart Plug,Sony,Smart Home,463.16,2,27-03-2025
+18b5da9a-780d-4467-a6b5-c41642a960f7,Smartphone,TP-Link,Wearables,108.34,2,05-07-2024
+4eaac69c-b1d2-4e28-ba37-58f61cee2772,,Samsung,Smart Home,242.4,17,26-12-2024
+81d1c9f7-19d7-4134-94f0-b673db7d7205,Smartwatch,OnePlus,Smart Home,345.86,18,02-10-2024
+da628f04-d971-461f-b34e-a2bcc1c3d10c,Smart Plug,Logitech,Electronics,350.13,9,12-09-2023
+e9dfb053-6b78-41f2-8050-f5c3a82bbdf1,Headphones,Samsung,Smart Home,16.93,4,16-09-2023
+2c04b7ca-310b-490a-a6c3-c0b5187c8c90,Gamepad,Sony,Electronics,368.87,8,16-04-2024
+19a68985-e340-4fb7-ae7a-530edb5260a2,Smartwatch,TP-Link,Accessories,27.67,19,05-12-2024
+c15c4764-30ad-428c-9219-42978cc7a436,Mouse,AmazonBasics,Wearables,72.05,6,06-08-2023
+18a2b8c8-8436-48ed-bf79-f02c3b2eb3d3,Bluetooth Speaker,Logitech,Electronics,196.68,17,11-09-2023
+791b27c8-035a-4eb7-b336-9b765f9659ca,Smart Plug,Apple,Accessories,451.88,15,06-09-2024
+2a53f957-d335-4c54-bf67-5c6898667b53,Gamepad,AmazonBasics,Electronics,43.38,19,26-04-2024
+447d30c8-544e-4881-a03d-9a069c6cef93,Keyboard,TP-Link,Smart Home,253.65,16,19-05-2024
+960918e9-2bc6-4762-be51-43a5e2fa858d,Smart Plug,TP-Link,Accessories,220.29,12,15-06-2025
+33f09da0-ae11-40cd-9fab-8bbfdd24c1e1,Smartwatch,Logitech,Gaming,351.43,15,01-02-2025
+cb6fe0c9-de21-4723-a4d4-c52fb43eb962,Mouse,Samsung,Electronics,80.42,8,26-01-2024
+865eea36-3aa6-4336-a243-8ee4fa064eef,Headphones,Sony,Wearables,183.98,16,01-03-2024
+d537e816-34e5-41e6-8bdb-a47d843b6a2a,Bluetooth Speaker,Boat,Electronics,50.16,15,14-01-2024
+44b47565-0fc3-4404-9d3d-815ea62cd819,Bluetooth Speaker,Apple,Electronics,455.14,7,05-12-2024
+2d8c0a35-e1d3-4b3c-a6fc-ec74d748c3f7,Smart Plug,OnePlus,Gaming,87.3,8,11-06-2024
+56eccbee-8568-4902-8e80-7ef296974635,Smartphone,Logitech,Smart Home,477.37,5,18-02-2024
+fc2dfb4a-c0d9-4c79-9d06-c3f7064b11a2,Bluetooth Speaker,Boat,Gaming,414.26,2,13-04-2025
+6d417306-d54b-426e-8a64-454a555c6cf2,Headphones,Logitech,Wearables,146.23,20,07-08-2023
+87436dd9-7bba-4519-9731-82db5231c775,Keyboard,TP-Link,Accessories,430.04,11,02-05-2024
+4840feaf-1b26-48be-8c1a-63bd8858d06d,Smartphone,AmazonBasics,Electronics,429,12,13-06-2025
+700f14a3-393b-4b2b-a8e4-b71901ca8eae,Smart Plug,Boat,Wearables,281.82,14,30-07-2025
+9ba0ffd3-e71a-4a61-adff-f9354dac606f,Mouse,Samsung,Wearables,221.35,1,01-01-2024
+e63ff4b3-1725-4bb2-9470-4c6e51e1d981,Headphones,Logitech,Gaming,460.95,9,07-06-2024
+cef2efa9-1bc9-4b45-a7b2-8e2c3cf00830,Keyboard,Sony,Electronics,377.52,18,21-12-2023
+ad9fa95b-d39a-4d42-a94e-4ae4997afcc7,Headphones,Samsung,Electronics,357,4,14-09-2023
+72cbb61e-bec5-46f2-aa03-4c143c14f505,Smartwatch,Logitech,Gaming,418.18,19,21-10-2023
+5a79b6a5-6ce2-49ac-ac02-1f8c4a0ced2d,Smartphone,TP-Link,Electronics,133.77,10,18-01-2025
+200ef3c6-f3c0-4a73-aaea-dcc65a561136,Bluetooth Speaker,Logitech,Accessories,72.37,1,07-08-2024
+1f5da744-6086-4fcc-b9b2-527f87650f23,Smartphone,Boat,Smart Home,142.91,19,13-01-2025
+8a6f3267-86c5-4b2b-93f0-58afc55908d4,Headphones,AmazonBasics,Accessories,122.2,16,28-07-2025
+0f9f8ceb-9f60-4dc4-8872-88ea8a8c7229,Headphones,OnePlus,Accessories,342.43,4,19-03-2024
+a419cacd-bdb5-4746-9ddc-894121c3041b,Bluetooth Speaker,OnePlus,Accessories,403.37,14,10-04-2024
+fa446791-e8d9-4238-af8d-c484b1c763ad,,Apple,Smart Home,202.2,19,12-01-2024
+fa0184f7-ff0d-49c1-9b15-1e9406f154db,Smart Plug,Boat,Electronics,192.5,5,01-12-2023
+5d761e90-446c-4ec4-a673-10cd1b02734a,Keyboard,Sony,Smart Home,406.78,15,11-01-2025
+31e17d0a-d101-485c-8e65-f86a8301750c,Mouse,AmazonBasics,Gaming,128.24,5,13-02-2024
+326122c2-93fe-44c4-8012-cb8400ba2cf4,Smartphone,Samsung,Wearables,225.98,2,09-04-2024
+f4188a4b-11ce-4c07-97df-a2dc1e89455e,Keyboard,Apple,Accessories,48.85,1,17-01-2025
+40951418-8f33-4165-b243-025f1cacb9a4,Keyboard,Logitech,Gaming,238.09,16,20-05-2024
+55ebd689-137c-49d6-b595-6b09426bace5,Headphones,Logitech,Wearables,379.89,5,20-08-2024
+a91ec823-5f7c-472a-a743-9926611052f6,Headphones,AmazonBasics,Electronics,201.3,6,28-09-2023
+747b9a30-f43c-41a0-861d-c9719c61de0d,Bluetooth Speaker,Boat,Accessories,292.87,14,03-02-2024
+855600c4-577d-4ad0-b7f8-ecd823775fe6,Smartphone,TP-Link,Electronics,403.71,3,03-09-2023
+c3c9a85f-22ed-446e-a9ea-e6b1a8778d52,Smartphone,Apple,Gaming,260.52,8,18-05-2025
+d81341b1-387f-47f4-a1a9-33216e994a21,Gamepad,OnePlus,Accessories,93.62,15,27-10-2023
+8b82a208-2d4d-4617-8e6d-e9d25065b826,Mouse,Sony,Smart Home,186.27,10,16-04-2024
+4d55e08e-a5e1-41dc-8ce2-313b28f9b95d,,,Accessories,308.98,19,21-10-2024
+b2d1a9a2-425a-4ba2-a4e4-de0043fd523b,Smartphone,Boat,Electronics,452.75,8,27-07-2024
+2898d717-66fc-49a3-94da-5f36bf756169,Headphones,Sony,Electronics,491.68,7,07-02-2025
+b44a57b2-07f5-4dca-980c-f38fe8465abf,Smart Plug,Boat,Gaming,10.01,1,24-09-2023
+a9bbaaf6-daf0-4280-9c4e-537b7ab0dd99,Bluetooth Speaker,Samsung,Wearables,268.3,7,10-07-2024
+c5e3df1b-7b48-46e6-951e-f4ec75a0fe97,Gamepad,Boat,Wearables,247.56,12,23-11-2024
+7be657d4-bcff-4ba3-b19b-57103815dd4f,Gamepad,,Smart Home,411.25,2,05-11-2023
+ae1baf49-3f33-4172-89e3-484ca41b586d,Bluetooth Speaker,Boat,Electronics,126.9,6,27-05-2025
+a6f8afa8-9911-4cd2-b425-612d18b9ab3a,Mouse,TP-Link,Accessories,15.4,5,27-11-2024
+6473ee19-afcc-43ee-8875-bd42d481e500,Bluetooth Speaker,Samsung,Wearables,132.42,10,17-05-2025
+7ee46c5d-7b51-4d47-98af-fafda392d266,Keyboard,OnePlus,Smart Home,244.07,12,21-04-2025
+cfa912f6-c4df-44c1-a1dd-c379909ef57b,Smartwatch,AmazonBasics,Gaming,433.03,6,22-03-2025
+53e90dde-2f0b-48b8-88d4-6f40fe44185d,Bluetooth Speaker,AmazonBasics,Wearables,282.72,5,03-05-2025
+4a6a94f1-d611-497b-aacb-c8d424d76b4b,Bluetooth Speaker,Apple,Electronics,192.95,1,05-11-2024
+8e25f216-0719-4d71-a6d4-10f507bdcf74,Smartwatch,Logitech,Wearables,494.44,13,25-09-2024
+bb22b7f8-bf0d-412b-b239-53679317bf9f,Smartphone,Logitech,Wearables,38.44,11,27-01-2025
+af42d5a6-0f7a-43f4-b4e8-8f5c33dac145,Headphones,Sony,Accessories,359.19,4,22-12-2023
+ec9bf978-b97f-4696-b7eb-693e962dcf20,Bluetooth Speaker,Samsung,Smart Home,397.81,20,26-10-2023
+b6e88ac2-1f14-4392-b062-2a9084b55b84,Smart Plug,Sony,Wearables,326.92,12,17-06-2025
+7d634cc6-ce42-42b6-ba37-066d0e7f97ad,Smartphone,TP-Link,Wearables,199.02,2,07-03-2025
+167ec6d2-6e0a-4c78-8e63-2b51539b96c0,Mouse,Logitech,Electronics,82.54,12,06-03-2025
+fb5b1f8b-4aec-4ae4-ac35-500f81245698,Smartwatch,AmazonBasics,Electronics,319.09,17,23-05-2024
+c6f0e42d-d521-4b74-9844-0dde3bb1d6a6,Gamepad,Samsung,Wearables,285.96,20,02-06-2025
+061b2bf9-6e8b-4b7b-be8f-a6f5f3fe5017,Gamepad,AmazonBasics,Gaming,348.93,11,21-10-2023
+36a36d47-38fe-41eb-b2d4-b6a8db494ec0,Headphones,Samsung,Electronics,390.15,1,18-06-2024
+e2499f73-5653-4606-a200-b952d34be620,Mouse,AmazonBasics,Electronics,250.43,4,09-05-2025
+74a193c8-277f-424f-85b6-a0df88f40c0a,Smartphone,Logitech,Electronics,87.87,1,07-02-2024
+7b6fd933-874f-4492-a227-b56b015765dc,Smartphone,Boat,Wearables,202.78,15,17-02-2024
+5cbe7d43-828c-4d0a-8f1f-f18999efdd2c,Smart Plug,OnePlus,Gaming,405.59,10,24-11-2023
+1be2bdd3-d736-4035-8c9e-e7adaf61ae81,Smartphone,Boat,Smart Home,218.43,5,14-10-2024
+223f0207-244e-47b1-8e7a-b71f3a76ff2e,Headphones,,Wearables,414.22,8,21-03-2024
+5426c497-1122-47a4-8eca-874b414a637e,Smartwatch,OnePlus,Accessories,325.74,16,01-04-2024
+216bc7d8-4974-408f-a805-a61738fe70f8,Mouse,AmazonBasics,Electronics,478.32,1,03-04-2024
+ed7ab994-0364-486c-bfd0-f0b16277c4fb,Gamepad,TP-Link,Smart Home,489.54,9,02-05-2025
+ddb4a408-e2c1-4e3c-bce3-7492959a393a,Bluetooth Speaker,,Wearables,285.88,12,31-07-2025
+db19ed45-9849-4a71-b4e0-b439d0dc6372,Mouse,Boat,Accessories,130.81,17,09-09-2023
+faf825e3-40f6-4fb1-a9b2-a97645d54767,Headphones,Apple,Smart Home,310.71,19,13-12-2024
+4fdbcf2d-5a77-4eb6-b522-fc18212c86c6,Headphones,Boat,Accessories,44.39,2,17-03-2025
+e78700f5-e956-4f08-8a27-a3e5b8c6ae04,Gamepad,Boat,Electronics,383.39,17,22-08-2024
+f9c19a97-f781-4fea-9de7-145c18ce445f,Smartwatch,Samsung,Accessories,412.45,11,09-04-2025
+31dc9524-65f0-4b85-864d-16782a2498a0,Bluetooth Speaker,Samsung,Gaming,446.38,5,23-01-2024
+036bd9b6-9079-483f-bfd2-575aa540df27,Keyboard,Samsung,Gaming,450.89,16,28-12-2023
+c68f2e48-efd5-4159-b9c5-5baa66b6094d,Smart Plug,TP-Link,Gaming,164.97,16,21-08-2024
+cd1a44c1-bac1-484c-950b-c6a6b159cbb2,Smart Plug,Apple,Accessories,322.13,17,10-11-2024
+0e49da0d-e18c-4ac9-b6d0-5373c3d8c131,Smartwatch,TP-Link,Wearables,335.21,11,26-07-2024
+2bbb8876-0a43-4bfe-b8c4-323a7121589e,,Apple,Smart Home,415.26,20,23-10-2023
+51bd683e-3e31-445f-bc6c-89e416ac5aeb,Keyboard,Sony,Wearables,395.61,3,10-11-2024
+665a925a-2653-4369-be5c-c5f08e96246e,Keyboard,TP-Link,Smart Home,179.92,18,22-10-2024
+877d25a6-a1c7-46cb-ad9c-c971d1a89d63,Smartwatch,Samsung,Accessories,69.88,14,23-02-2025
+a33adc9d-5582-4428-87a1-c93338ce5899,Bluetooth Speaker,Samsung,Wearables,210.08,13,10-06-2024
+d25cdbde-946a-4585-87ab-64f2eb460142,Smartwatch,Boat,Wearables,44.91,18,15-08-2023

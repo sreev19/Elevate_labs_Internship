@@ -1,0 +1,5 @@
+The dataset underwent several preprocessing steps to ensure it was clean, consistent, and ready for analysis. First, the raw CSV file was loaded and inspected to understand the structure, identify missing values, and check for duplicates. Missing entries in the "Brand" and "Product Name" columns were filled with a placeholder value ("Unknown") to maintain data completeness.
+
+Duplicate rows were identified and removed to ensure each record was unique. Text columns like "Brand", "Product Name", and "Category" were cleaned by removing extra spaces and standardizing their format for consistency. The "Order Date" column was converted from text to a proper datetime format to enable time-based analysis. Additionally, all column names were standardized by converting them to lowercase and replacing spaces with underscores.
+
+Finally, the cleaned dataset was saved as a new CSV file, making it ready for further data analysis and visualization tasks.
